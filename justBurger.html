@@ -72,29 +72,34 @@
 	.container {
 		width: 100%;
 		display: flex;
+		flex-wrap: wrap;
 		justify-content: flex-start;
 		background-color: white;
 		gap: 20px;
 		margin-top: 200px;
 	}
 	
-	.entrata {
-		width: 40%;
+	.container .entrata {
+		width: auto;
+		flex: 1;
+		max-width: 50%;
 	}
 	
-	.entrata img {
+	.container .entrata img {
 		width: 100%;
 		height: auto;
 		display: block;
 		padding-top: 30px;
 	}
 	
-	.testo1 {
-		width: 60%;
+	.container .testo1 {
+		width: auto;
+		max-width: 50%;
 		margin: 0;
 		padding-top: 40px;
 		font-size: 20px;
 		display: block;
+		flex: 1;
 	}
 	
 	.testo1 p {
@@ -157,6 +162,114 @@
 		width: 30px;
 		height: 30px;
 	}
+	
+	.riga-puntini {
+		width: 100%;
+		flex-basis: 100%;
+		border-top: 2px dotted gray;
+		margin: 40px 0; 
+	}
+	
+	.ordina {
+		width: 100%;
+		margin-top: 20px;
+		flex-basis: 100%;
+		padding-bottom: 60px;
+		background-image: linear-gradient(rgba(0,0,0.6), rgba(0,0,0,0.6)), url("sfondoordina");
+		background-size: cover;
+		background-position: center;
+		border-radius: 20px;
+		padding: 40px;
+		margin: 40px auto;
+		max-width: 900px;
+		text-align: center;
+		color: white;
+	}
+	
+	.ordina .btn-chi-siamo {
+		display: inline-block;
+		margin-top: 20px;
+	}
+	
+	.ordina .riga-bottone {
+		display: flex;
+		justify-content: center;
+		text-align: center;
+		width: 100%;
+	}
+	
+	.etichetta2 {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		letter-spacing: 2px;
+		font-weight: bold;
+		text-align: center;
+	}
+	
+	.etichetta2 span {
+		display: inline-block;
+		width: 35px;
+		height: 4px;
+		background-color: red;
+		border-radius: 2px;
+	}
+	
+	.perche {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.perche h2 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.etichetta-perche {
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #e63946;
+}
+
+.sottotitolo {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.griglia-perche {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    text-align: left;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 320px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.icona {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
 	</style>
 </head>
 <body> 
@@ -165,7 +278,7 @@
  	<nav>
  	<ul>
  		<li><a href="justBurger.html">Home</a>
- 		<li><a href="#">Chi siamo</a>
+ 		<li><a href="chiSiamo.html">Chi siamo</a>
  		<li><select>
  			<option value="#" selected disabled hidden>Location</option>
  			<option value="#">Milano</option>
@@ -212,6 +325,58 @@
 			</div>
 		</div>
 	</div>
+		<div class="riga-puntini"></div>
+		<div class="ordina">
+			<p class="etichetta2"><span></span>ORDINA ONLINE</p>
+				<h2>Ordina il tuo burger preferito!</h2>
+				<p>Scegli il tuo burger e ordinalo in pochi click</p>
+			<div class="riga-bottone">
+				<a href="#" class="btn-chi-siamo">ORDINA ORA</a>
+			</div>
+		</div>
+		<div class="perche">
+    <p class="etichetta-perche">JUST BURGER</p>
+    <h2>Perché tutti amano Just Burger</h2>
+    <p class="sottotitolo">Ha perso il fast. È rimasto solo il food.</p>
+
+    <div class="griglia-perche">
+        <div class="card">
+            <div class="icona">🍔</div>
+            <h3>Pane artigianale</h3>
+            <p>Pane morbido a lievitazione naturale, preparato ogni giorno con ingredienti freschi e genuini.</p>
+        </div>
+
+        <div class="card">
+            <div class="icona">🥬</div>
+            <h3>Ingredienti di prima scelta</h3>
+            <p>Scegliamo solo gli ingredienti migliori per un'esperienza nel gusto sempre ricca e costante.</p>
+        </div>
+
+        <div class="card">
+            <div class="icona">👨‍🍳</div>
+            <h3>Menù ricco</h3>
+            <p>Non solo burger: Antipasti, BBQ, Hot dog, Insalate, Torte.</p>
+        </div>
+
+        <div class="card">
+            <div class="icona">🌱</div>
+            <h3>Vegan Burger</h3>
+            <p>Anche chi ama il vegetale trova il suo burger preferito, senza rinunciare al sapore.</p>
+        </div>
+
+        <div class="card">
+            <div class="icona">🌾</div>
+            <h3>Gluten free burger</h3>
+            <p>Pane senza glutine per tutti, perché nessuno deve rinunciare a un buon burger.</p>
+        </div>
+
+        <div class="card">
+            <div class="icona">🐾</div>
+            <h3>Pet-friendly</h3>
+            <p>I tuoi amici a 4 zampe sono i benvenuti, da noi stanno come a casa.</p>
+        </div>
+    </div>
+</div>
 	</div>
 </body>
 </html> 
